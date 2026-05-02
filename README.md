@@ -29,7 +29,7 @@ Servis çalıştıktan sonra API'ye şu adresten erişilebilir:
 
 🧪 API Kullanımı ve Test
 Etkileşimli Dokümantasyon
-API'yi test etmek için tarayıcınızdan http://localhost:7001/docs adresine giderek Swagger UI arayüzüne erişebilirsiniz.
+API'yi test etmek için tarayıcınızdan http://localhost:7001/docs#/default/predict_predict_post adresine giderek Swagger UI arayüzüne erişebilirsiniz.
 
 Tahmin (Inference) Endpoint'i
 Endpoint: POST /predict
