@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  fastapi-service:
+    build: .
+    container_name: mask_detection_container
+    ports:
+      - "7001:8000"
+    platform: linux/arm64
+    volumes:
+      - ./app:/code/app
